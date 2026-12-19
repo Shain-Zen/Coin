@@ -1,0 +1,3 @@
+{
+  "manifest": "{\n  \"name\": \"Coin\",\n  \"short_name\": \"Coin\",\n  \"start_url\": \"./index.html\",\n  \"scope\": \"./\",\n  \"display\": \"standalone\",\n  \"background_color\": \"#111113\",\n  \"theme_color\": \"#111113\",\n  \"icons\": [\n    {\n      \"src\": \"LOGO.png\",\n      \"sizes\": \"512x512\",\n      \"type\": \"image/png\",\n      \"purpose\": \"any maskable\"\n    }\n  ]\n}"
+}
